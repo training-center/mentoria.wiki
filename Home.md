@@ -2,23 +2,8 @@
 
 > Em constante evolução
 
-Um projeto para ajudar pessoas em início de carreira (ou não) a irem ao infinito e além em seus objetivos!
-
-<ul>
-  <li><a href="https://ctgroups.herokuapp.com/" target="_blank" title="Entre no nosso grupo no Slack">Entre no nosso grupo no Slack</a></li>
-  <li><a href="https://medium.com/trainingcenter/como-se-comportar-no-slack-do-training-center-a3715fb7c00f" target="_blank" title="Saiba como se comportar no nosso Slack">Saiba como se comportar no nosso Slack</a></li>
-  <li><a href="https://twitter.com/trainingcentr" target="_blank" title="Siga-nos no Twitter">Siga-nos no Twitter</a></li>
-  <li><a href="https://medium.com/trainingcenter" target="_blank" title="Leia nossos artigos no Medium">Leia nossos artigos no Medium</a></li>
-  <li><a href="https://bitly.com/quero-post-no-training-center" target="_blank" title="Peça um post para as pessoas que escrevem para o Training Center">Peça um post para as pessoas que escrevem para o Training Center</a></li>
-  <li><a href="https://www.youtube.com/c/TrainingCenterChannel" target="_blank" title="Acompanhe nossos vídeos no YouTube">Acompanhe nossos vídeos no YouTube</a></li>
-</ul>
-
-Se você nunca mexeu com Git e GitHub, nós recomendamos que você faça esse curso (gratuito e sensacional) do [@willianjusten](https://github.com/willianjusten), pois nós utilizamos o GitHub para quase tudo o que fazemos e você vai imergir nesse mundo junto conosco: [Git e GitHub para iniciantes](https://www.udemy.com/git-e-github-para-iniciantes/).
-
-Nós esperamos que você leia esse documento sobre como funciona o projeto Mentoria; ou ao menos as partes que lhe interessam como [O que é o Mentoria](#o-que-é-o-mentoria), [Como funciona](#como-funciona), [O que é um(a) Mentor(a)](#o-que-é-uma-mentora), [Quero ser Mentor(a)](#quero-ser-mentora) ou [Preciso de um(a) Mentor(a)](#preciso-de-uma-mentora), [Regras de conduta](#regras-de-conduta), [Mantenha o contato conosco](#mantenha-o-contato-conosco), antes de qualquer coisa.
-
 **Sumário**
-
+- [Introdução](#introdução)
 - [O que é o Mentoria](#o-que-é-o-mentoria)
 - [Como surgiu o Mentoria](#como-surgiu-o-mentoria)
 - [Como funciona](#como-funciona)
@@ -33,6 +18,23 @@ Nós esperamos que você leia esse documento sobre como funciona o projeto Mento
 - [O que é o CT (Centro de Treinamento)](#o-que-é-o-ct-centro-de-treinamento)
 - [Quem apoia o CT](https://github.com/training-center/sobre/blob/master/README.md#quem-apoia-o-ct)
 
+
+## Introdução
+
+Um projeto para ajudar pessoas em início de carreira (ou não) a irem ao infinito e além em seus objetivos!
+
+<ul>
+  <li><a href="https://ctgroups.herokuapp.com/" target="_blank" title="Entre no nosso grupo no Slack">Entre no nosso grupo no Slack</a></li>
+  <li><a href="https://medium.com/trainingcenter/como-se-comportar-no-slack-do-training-center-a3715fb7c00f" target="_blank" title="Saiba como se comportar no nosso Slack">Saiba como se comportar no nosso Slack</a></li>
+  <li><a href="https://twitter.com/trainingcentr" target="_blank" title="Siga-nos no Twitter">Siga-nos no Twitter</a></li>
+  <li><a href="https://medium.com/trainingcenter" target="_blank" title="Leia nossos artigos no Medium">Leia nossos artigos no Medium</a></li>
+  <li><a href="https://bitly.com/quero-post-no-training-center" target="_blank" title="Peça um post para as pessoas que escrevem para o Training Center">Peça um post para as pessoas que escrevem para o Training Center</a></li>
+  <li><a href="https://www.youtube.com/c/TrainingCenterChannel" target="_blank" title="Acompanhe nossos vídeos no YouTube">Acompanhe nossos vídeos no YouTube</a></li>
+</ul>
+
+Se você nunca mexeu com Git e GitHub, nós recomendamos que você faça esse curso (gratuito e sensacional) do [@willianjusten](https://github.com/willianjusten), pois nós utilizamos o GitHub para quase tudo o que fazemos e você vai imergir nesse mundo junto conosco: [Git e GitHub para iniciantes](https://www.udemy.com/git-e-github-para-iniciantes/).
+
+Nós esperamos que você leia esse documento sobre como funciona o projeto Mentoria; ou ao menos as partes que lhe interessam como [O que é o Mentoria](#o-que-é-o-mentoria), [Como funciona](#como-funciona), [O que é um(a) Mentor(a)](#o-que-é-uma-mentora), [Quero ser Mentor(a)](#quero-ser-mentora) ou [Preciso de um(a) Mentor(a)](#preciso-de-uma-mentora), [Regras de conduta](#regras-de-conduta), [Mantenha o contato conosco](#mantenha-o-contato-conosco), antes de qualquer coisa.
 
 ## O que é o Mentoria
 
