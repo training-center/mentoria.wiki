@@ -2,23 +2,6 @@
 
 > Em constante evolução
 
-**Sumário**
-- [Introdução](#introdução)
-- [O que é o Mentoria](#o-que-é-o-mentoria)
-- [Como surgiu o Mentoria](#como-surgiu-o-mentoria)
-- [Como funciona](#como-funciona)
-- [O que é um(a) Mentor(a)](#o-que-é-uma-mentora)
-- [Nossos Mentores(as)](#nossos-mentoresas)
-- [Nossos Mentorados(as)](#nossos-mentoradosas)
-- [Quero ser Mentor(a)](#quero-ser-mentora)
-- [Preciso de um(a) Mentor(a)](#preciso-de-uma-mentora)
-- [Regras de conduta](#regras-de-conduta)
-- [Mantenha o contato conosco](#mantenha-o-contato-conosco)
-- [Desejo contribuir financeiramente](#desejo-contribuir-financeiramente)
-- [O que é o CT (Centro de Treinamento)](#o-que-é-o-ct-centro-de-treinamento)
-- [Quem apoia o CT](https://github.com/training-center/sobre/blob/master/README.md#quem-apoia-o-ct)
-
-
 ## Introdução
 
 Um projeto para ajudar pessoas em início de carreira (ou não) a irem ao infinito e além em seus objetivos!
